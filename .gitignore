@@ -1,0 +1,51 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.joblib
+
+# Model files
+thyroid_model.pkl
+*.model
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# CSV / Data files (optional – comment out if you want to track dataset)
+*.csv
+
+# macOS Files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VSCode
+.vscode/
+
+# Python cache
+*.cache/
+.cache/
+pip-wheel-metadata/
+build/
+dist/
+
+# Environment-related
+.env
+*.env
+
+# Byte-compiled
+*.sqlite3
+
+# Temporary files
+tmp/
+temp/
